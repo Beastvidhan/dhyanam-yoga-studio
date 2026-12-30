@@ -1,17 +1,21 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700;800&display=swap');
 
 @import "tailwindcss";
 
 @theme {
-  --color-ivory: #F6F1E8;
-  --color-sand: #D8C8AC;
-  --color-sage: #879477;
-  --color-forest: #354A38;
-  --color-charcoal: #252A24;
+  /* Lavender Serenity */
 
-  --font-heading: "Lora", serif;
-  --font-body: "Manrope", sans-serif;
+  --color-ivory: #F8F3F0;
+  --color-sand: #E9B9A9;
+  --color-sage: #B9A4D0;
+  --color-forest: #33243F;
+  --color-charcoal: #302A32;
+
+  /* New Typography */
+
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "DM Sans", sans-serif;
 }
 
 * {
@@ -20,20 +24,62 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 100px;
 }
 
 body {
   margin: 0;
-  background: #F6F1E8;
-  color: #252A24;
-  font-family: "Manrope", sans-serif;
+  background: #F8F3F0;
+  color: #302A32;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-button, a {
+/* Elegant editorial headings */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-heading {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+/* Body typography */
+
+p,
+a,
+button,
+input,
+textarea,
+select,
+label,
+span {
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Buttons and interactions */
+
+button,
+a {
   -webkit-tap-highlight-color: transparent;
 }
 
+button {
+  cursor: pointer;
+}
+
+/* Text selection */
+
 ::selection {
-  background: #879477;
-  color: white;
+  background: #B9A4D0;
+  color: #33243F;
 }
