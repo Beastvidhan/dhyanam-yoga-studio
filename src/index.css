@@ -1,0 +1,39 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #F6F1E8;
+  --color-sand: #D8C8AC;
+  --color-sage: #879477;
+  --color-forest: #354A38;
+  --color-charcoal: #252A24;
+
+  --font-heading: "Lora", serif;
+  --font-body: "Manrope", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #F6F1E8;
+  color: #252A24;
+  font-family: "Manrope", sans-serif;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #879477;
+  color: white;
+}
